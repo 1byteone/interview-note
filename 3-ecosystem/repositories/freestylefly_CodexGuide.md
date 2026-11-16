@@ -1,6 +1,6 @@
 # freestylefly/CodexGuide
 
-> ⭐ 3,979 | 🗣 TypeScript | [GitHub](https://github.com/freestylefly/CodexGuide) | 收录: 2026-08-22
+> ⭐ 4,017 | 🗣 TypeScript | [GitHub](https://github.com/freestylefly/CodexGuide) | 收录: 2026-08-22
 
 ---
 
@@ -8,7 +8,7 @@
 
 | 字段 | 值 |
 |------|-----|
-| Stars | 3,979 |
+| Stars | 4,017 |
 | 语言 | TypeScript |
 | Topics | 无 |
 | 生态 | E02 · Codex 生态 |

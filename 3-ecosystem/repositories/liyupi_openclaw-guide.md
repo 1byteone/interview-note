@@ -1,6 +1,6 @@
 # liyupi/openclaw-guide
 
-> ⭐ 188 | 🗣 PowerShell | [GitHub](https://github.com/liyupi/openclaw-guide) | 收录: 2026-08-22
+> ⭐ 190 | 🗣 PowerShell | [GitHub](https://github.com/liyupi/openclaw-guide) | 收录: 2026-08-22
 
 ---
 
@@ -8,7 +8,7 @@
 
 | 字段 | 值 |
 |------|-----|
-| Stars | 188 |
+| Stars | 190 |
 | 语言 | PowerShell |
 | Topics | agents, ai, openclaw, claude, gpt, qwen |
 | 生态 | E04 · Hermes/OpenClaw 生态 |
