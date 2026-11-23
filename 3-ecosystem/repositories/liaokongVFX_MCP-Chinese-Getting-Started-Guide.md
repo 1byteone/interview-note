@@ -1,6 +1,6 @@
 # liaokongVFX/MCP-Chinese-Getting-Started-Guide
 
-> ⭐ 3,584 | 🗣 N/A | [GitHub](https://github.com/liaokongVFX/MCP-Chinese-Getting-Started-Guide) | 收录: 2026-08-22
+> ⭐ 3,586 | 🗣 N/A | [GitHub](https://github.com/liaokongVFX/MCP-Chinese-Getting-Started-Guide) | 收录: 2026-08-22
 
 ---
 
@@ -8,7 +8,7 @@
 
 | 字段 | 值 |
 |------|-----|
-| Stars | 3,584 |
+| Stars | 3,586 |
 | Topics | ai, deepseek, mcp, mcp-server, modelcontextprotocol |
 | 生态 | E05 · MCP 协议生态 |
 

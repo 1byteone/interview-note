@@ -1,6 +1,6 @@
 # FlorianBruniaux/claude-code-ultimate-guide
 
-> ⭐ 6,450 | 🗣 Python | [GitHub](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) | 收录: 2026-08-22
+> ⭐ 7,110 | 🗣 Python | [GitHub](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) | 收录: 2026-08-22
 
 ---
 
@@ -8,7 +8,7 @@
 
 | 字段 | 值 |
 |------|-----|
-| Stars | 6,450 |
+| Stars | 7,110 |
 | 语言 | Python |
 | Topics | agentic-coding, ai-coding, anthropic, claude, claude-code, mcp-servers, prompt-engineering, vibe-coding |
 | 生态 | E01 · Claude Code 生态 |
