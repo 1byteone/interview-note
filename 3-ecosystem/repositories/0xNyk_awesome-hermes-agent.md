@@ -1,6 +1,6 @@
 # 0xNyk/awesome-hermes-agent
 
-> ⭐ 6,064 | 🗣 N/A | [GitHub](https://github.com/0xNyk/awesome-hermes-agent) | 收录: 2026-08-22
+> ⭐ 6,091 | 🗣 N/A | [GitHub](https://github.com/0xNyk/awesome-hermes-agent) | 收录: 2026-08-22
 
 ---
 
@@ -8,7 +8,7 @@
 
 | 字段 | 值 |
 |------|-----|
-| Stars | 6,064 |
+| Stars | 6,091 |
 | Topics | agent-skills, ai-agents, hermes-agent, mcp, memory, nous-research |
 | 生态 | E04 · Hermes/OpenClaw 生态 |
 

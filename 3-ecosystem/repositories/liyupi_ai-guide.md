@@ -1,6 +1,6 @@
 # liyupi/ai-guide
 
-> ⭐ 22,323 | 🗣 JavaScript | [GitHub](https://github.com/liyupi/ai-guide) | 收录: 2026-08-22
+> ⭐ 22,512 | 🗣 JavaScript | [GitHub](https://github.com/liyupi/ai-guide) | 收录: 2026-08-22
 
 ---
 
@@ -8,7 +8,7 @@
 
 | 字段 | 值 |
 |------|-----|
-| Stars | 22,323 |
+| Stars | 22,512 |
 | 语言 | JavaScript |
 | Topics | ai, llm, mcp, rag, vibe-coding, openclaw, deepseek, claude |
 | 生态 | E06 · 通识与基础 |

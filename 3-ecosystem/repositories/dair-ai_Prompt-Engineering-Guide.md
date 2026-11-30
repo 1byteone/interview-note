@@ -1,6 +1,6 @@
 # dair-ai/Prompt-Engineering-Guide
 
-> ⭐ 80,306 | 🗣 MDX | [GitHub](https://github.com/dair-ai/Prompt-Engineering-Guide) | 收录: 2026-08-22
+> ⭐ 80,461 | 🗣 MDX | [GitHub](https://github.com/dair-ai/Prompt-Engineering-Guide) | 收录: 2026-08-22
 
 ---
 
@@ -8,7 +8,7 @@
 
 | 字段 | 值 |
 |------|-----|
-| Stars | 80,306 |
+| Stars | 80,461 |
 | 语言 | MDX |
 | Topics | agent, agents, ai-agents, chatgpt, deep-learning, generative-ai, llms, prompt-engineering, rag |
 | 生态 | E06 · 通识与基础 |
