@@ -1,6 +1,6 @@
 # lingxling/awesome-skills-cn
 
-> ⭐ 341 | 🗣 Python | [GitHub](https://github.com/lingxling/awesome-skills-cn) | 收录: 2026-08-22
+> ⭐ 343 | 🗣 Python | [GitHub](https://github.com/lingxling/awesome-skills-cn) | 收录: 2026-08-22
 
 ---
 
@@ -8,7 +8,7 @@
 
 | 字段 | 值 |
 |------|-----|
-| Stars | 341 |
+| Stars | 343 |
 | 语言 | Python |
 | Topics | agents, claude-skills, openclaw, skills, chinese |
 | 生态 | E06 · 通识与基础 |
