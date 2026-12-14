@@ -1,6 +1,6 @@
 # jwangkun/hermes-agent-guide
 
-> ⭐ 807 | 🗣 Python | [GitHub](https://github.com/jwangkun/hermes-agent-guide) | 收录: 2026-08-22
+> ⭐ 812 | 🗣 Python | [GitHub](https://github.com/jwangkun/hermes-agent-guide) | 收录: 2026-08-22
 
 ---
 
@@ -8,7 +8,7 @@
 
 | 字段 | 值 |
 |------|-----|
-| Stars | 807 |
+| Stars | 812 |
 | 语言 | Python |
 | Topics | 无 |
 | 生态 | E04 · Hermes/OpenClaw 生态 |

@@ -1,6 +1,6 @@
 # ombharatiya/ai-system-design-guide
 
-> ⭐ 4,862 | 🗣 N/A | [GitHub](https://github.com/ombharatiya/ai-system-design-guide) | 收录: 2026-08-22
+> ⭐ 5,009 | 🗣 N/A | [GitHub](https://github.com/ombharatiya/ai-system-design-guide) | 收录: 2026-08-22
 
 ---
 
@@ -8,7 +8,7 @@
 
 | 字段 | 值 |
 |------|-----|
-| Stars | 4,862 |
+| Stars | 5,009 |
 | Topics | agentic-ai, ai, llm, rag, system-design-interview 等 |
 | 生态 | E06 · 通识与基础 |
 
